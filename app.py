@@ -8,6 +8,8 @@ Person.read(filename + 'Person.db')
 prev_option = ""
 app.secret_key = 'BAD_SECRET_KEY'
 
+#alterei
+
 @app.route("/", methods=["post","get"])
 def index():
     global prev_option
